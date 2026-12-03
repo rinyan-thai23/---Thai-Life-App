@@ -1,8 +1,8 @@
 {
   "source": "https://oil-price.bangchak.co.th/ApiOilPrice2/en",
-  "date": "02/12/2026",
-  "announcement_date": "25/11/2026",
-  "effective_note": "Are effective on 26 November 2026 from 5:00 PM",
+  "date": "03/12/2026",
+  "announcement_date": "02/12/2026",
+  "effective_note": "Are effective on 3 December 2026 from 5:00 PM",
   "items": [
     {
       "name": "DIESEL B20",
@@ -26,8 +26,8 @@
     },
     {
       "name": "Gasohol E85 S EVO",
-      "price": 30.63,
-      "tomorrow": 30.63
+      "price": 31.38,
+      "tomorrow": 31.38
     },
     {
       "name": "Gasohol E20 S EVO",
@@ -36,14 +36,14 @@
     },
     {
       "name": "Gasohol 91 S EVO",
-      "price": 37.07,
-      "tomorrow": 37.07
+      "price": 37.82,
+      "tomorrow": 37.82
     },
     {
       "name": "Gasohol 95 S EVO",
-      "price": 37.44,
-      "tomorrow": 37.44
+      "price": 38.19,
+      "tomorrow": 38.19
     }
   ],
-  "fetched_at": "2026-12-02T12:15:36.651Z"
+  "fetched_at": "2026-12-03T16:14:46.060Z"
 }
