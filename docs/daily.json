@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:17:14+07:00",
+  "updated_at": "2026-12-04T17:53:04+07:00",
   "fx": {
     "thb_jpy": 4.741978411947361,
     "usd_thb": 33.815,
     "as_of": "2026-12-03",
     "is_sample": false,
-    "updated_at": "2026-12-04T04:17:14+07:00",
+    "updated_at": "2026-12-04T17:53:04+07:00",
     "source": "Frankfurter / ECB"
   },
   "lucky": {
     "numbers": [
-      "78",
-      "86",
-      "75"
+      "41",
+      "96",
+      "89"
     ],
     "is_sample": false,
     "date": "2026-12-04",
-    "updated_at": "2026-12-04T04:17:14+07:00"
+    "updated_at": "2026-12-04T17:53:04+07:00"
   },
   "holiday_years": [
     2026,
