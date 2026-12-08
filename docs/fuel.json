@@ -1,6 +1,6 @@
 {
   "source": "https://oil-price.bangchak.co.th/ApiOilPrice2/en",
-  "date": "08/12/2026",
+  "date": "09/12/2026",
   "announcement_date": "02/12/2026",
   "effective_note": "Are effective on 3 December 2026 from 5:00 PM",
   "items": [
@@ -45,5 +45,5 @@
       "tomorrow": 38.19
     }
   ],
-  "fetched_at": "2026-12-08T09:35:12.901Z"
+  "fetched_at": "2026-12-08T21:42:05.873Z"
 }
