@@ -1,18 +1,18 @@
 {
   "source": "https://oil-price.bangchak.co.th/ApiOilPrice2/en",
-  "date": "11/12/2026",
-  "announcement_date": "02/12/2026",
-  "effective_note": "Are effective on 3 December 2026 from 5:00 PM",
+  "date": "12/12/2026",
+  "announcement_date": "11/12/2026",
+  "effective_note": "Are effective on 12 December 2026 from 5:00 PM",
   "items": [
     {
       "name": "DIESEL B20",
-      "price": 32.9,
-      "tomorrow": 32.9
+      "price": 32.2,
+      "tomorrow": 32.2
     },
     {
       "name": "Hi Diesel S",
-      "price": 39.34,
-      "tomorrow": 39.34
+      "price": 38.64,
+      "tomorrow": 38.64
     },
     {
       "name": "Hi Premium Diesel Plus",
@@ -45,5 +45,5 @@
       "tomorrow": 38.19
     }
   ],
-  "fetched_at": "2026-12-11T02:59:43.723Z"
+  "fetched_at": "2026-12-12T02:59:48.404Z"
 }
